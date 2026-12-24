@@ -878,3 +878,23 @@ img{max-width:100%}
 
 .about-banner img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
 
+
+.terms-page{max-width:920px;margin:0 auto}.terms-page .terms-lead{font-size:18px;line-height:1.75;color:#344652;margin:0 0 30px}.terms-page section{padding:20px 0;border-top:1px solid #dce3e8}.terms-page section h2{font:700 22px/1.35 Lato,Arial,sans-serif;letter-spacing:-.02em;margin:0 0 8px;color:#15354b}.terms-page section p{margin:0;line-height:1.75}.terms-contact{margin-top:24px;padding:22px 24px;background:#eef2f3;border:1px solid #d8e0e4;border-radius:12px;display:flex;justify-content:space-between;align-items:center;gap:18px}.terms-contact h2{font-size:24px;margin-bottom:6px}.terms-contact p{margin:0}.legal a{color:#d4e3ff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.terms-page .terms-lead{font-size:16px}.terms-page section{padding:16px 0}.terms-contact{align-items:flex-start;flex-direction:column;padding:18px}}
+
+
+/* Keep utility icons aligned with their labels on narrow screens. */
+@media(max-width:720px){.classic-utility .wrap{align-items:center}.classic-utility .wrap>a{white-space:nowrap;flex:0 0 auto;line-height:1.25}}
+/* Keep privacy and terms links together on one footer line. */
+.legal>span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;flex-wrap:nowrap}.legal>span>a{white-space:nowrap}
+
+
+/* Smooth reveal and directional hover motion. */
+.scroll-reveal{opacity:0;transform:translateY(18px);transition:opacity .62s ease var(--reveal-delay,0ms),transform .62s cubic-bezier(.2,.7,.2,1) var(--reveal-delay,0ms)}
+.scroll-reveal.is-revealed{opacity:1;transform:translateY(0)}
+.stat-count{font-variant-numeric:tabular-nums;display:block}
+.text-link svg,.dept-card-links svg,.home-doctor-link svg,.blog-read-link svg,.section-head .text-link svg{transition:transform .22s ease}
+a:hover>.text-link svg,a:hover>.home-doctor-link svg,.text-link:hover svg,.dept-card-links a:hover svg,.home-doctor-link:hover svg,.blog-read-link:hover svg,.section-head .text-link:hover svg{transform:translateX(4px)}
+.classic-utility a,.classic-whatsapp,.classic-email{transition:color .2s ease,background-color .2s ease,transform .2s ease}
+.classic-utility a:hover{transform:translateY(-1px)}
+@media(prefers-reduced-motion:reduce){.scroll-reveal{opacity:1;transform:none;transition:none}.text-link svg,.dept-card-links svg,.home-doctor-link svg,.blog-read-link svg,.section-head .text-link svg,.classic-utility a{transition:none}}
