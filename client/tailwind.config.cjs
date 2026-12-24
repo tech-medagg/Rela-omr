@@ -1,0 +1,1 @@
+module.exports={content:['./client/**/*.{html,jsx}'],theme:{extend:{colors:{primary:'#002447',secondary:'#006781',bronze:'#964908',surface:'#F8FAFC'},fontFamily:{display:['Libre Baskerville','serif'],body:['Lato','sans-serif'],mono:['Red Hat Mono','monospace']}}},plugins:[]};

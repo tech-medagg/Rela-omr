@@ -1,0 +1,13 @@
+import React from 'react';
+import {Link,useParams} from 'react-router-dom';
+import {ArrowRight,ExternalLink} from 'lucide-react';
+const source='https://relahospitals.com/our-doctor/';
+export const doctors=[
+ {slug:'mohamed-rela',name:'Prof. Mohamed Rela',specialty:'Liver Disease & Transplantation',image:'/images/rela-mohamed.webp'},
+ {slug:'mohammed-ajaz-ghani',name:'Dr. Mohammed Ajaz Ghani',specialty:'Rela Hospitals Redhills',image:'/images/rela-ghani.jpg'},
+ {slug:'gopal',name:'Dr. Gopal D',specialty:'Rela Hospitals Redhills',image:'/images/rela-gopal.jpg'},
+ {slug:'lakshmipriya',name:'Dr. Lakshmipriya',specialty:'Rela Hospitals Redhills',image:'/images/rela-lakshmi.jpg'},
+ ...[['sivabhagyam','Dr. Sivabhagyam'],['sujith-surendhar','Dr. Sujith Surendhar'],['uma-mageshwari','Dr. Uma Mageshwari'],['ben-franklin-jacob','Dr. E. Ben Franklin Jacob']].map(([slug,name],i)=>({slug,name,specialty:i===3?'Anaesthesiology and Critical Care':'Specialty unconfirmed',image:'/images/shared-doctor-'+i+'.png'}))
+];
+export function DoctorShowcase(){return <section className="portrait-section"><div className="wrap"><div className="portrait-heading"><div className="eyebrow">FEATURED SPECIALISTS</div><h2>Meet Our Doctors</h2><p>Explore featured profiles from the official Rela Hospitals Redhills directory.</p></div><div className="portrait-grid">{doctors.map((d,i)=><article className="portrait-card" key={d.slug}><Link to={'/rela-doctors/'+d.slug} className="portrait-image"><img src={d.image} alt={d.name}/></Link><div className="portrait-info"><span className="portrait-label">REDHILLS · {String(i+1).padStart(2,'0')}</span><h3>{d.name}</h3><p>{d.specialty}</p><Link className="text-link" to={'/rela-doctors/'+d.slug}>View Profile <ArrowRight size={15}/></Link></div></article>)}</div><p className="portrait-source">Portraits and names from <a href={source} target="_blank" rel="noreferrer">Rela Hospitals Redhills <ExternalLink size={13}/></a>. Confirm OMR consultation availability with the care desk.</p></div></section>}
+export function RelaDoctorProfile(){const {slug}=useParams();const d=doctors.find(x=>x.slug===slug);return <section className="portrait-section"><div className="wrap">{d?<><Link className="text-link" to="/find-a-doctor">← Back to doctors</Link><div className="portrait-profile"><img src={d.image} alt={d.name}/><div><div className="eyebrow">RELA HOSPITALS REDHILLS</div><h1>{d.name}</h1><p>{d.specialty}</p><p>Visit the official directory for current profile details and consultation information.</p><a className="btn" href={source} target="_blank" rel="noreferrer">Official Doctor Directory <ExternalLink size={15}/></a></div></div></>:<p>Profile not found. <Link to="/find-a-doctor">Return to doctors</Link></p>}</div></section>}
