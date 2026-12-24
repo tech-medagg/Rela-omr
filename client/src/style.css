@@ -875,3 +875,6 @@ img{max-width:100%}
 
 .classic-utility{background:#42474b;color:#fff}.classic-utility .classic-whatsapp{background:#f2a900;color:#20282c}.classic-logo img{filter:none}.classic-utility .classic-whatsapp:hover{background:#ffd04b;color:#20282c}@media(max-width:720px){.classic-utility{background:#42474b;color:#fff}}
 
+
+.about-banner img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+
