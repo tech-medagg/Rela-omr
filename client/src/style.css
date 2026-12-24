@@ -184,7 +184,7 @@ nav a.active,nav a:hover,nav button:hover{color:#995900}
 .classic-toggle{display:none}
 @media(max-width:1250px){.classic-nav nav{font-size:12px;gap:8px}.classic-logo img{width:140px}.classic-ctas .btn{padding:9px;font-size:12px}}
 @media(max-width:1000px){.classic-toggle{display:block}.classic-nav nav{display:none}.classic-nav nav.classic-open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:white;padding:18px 28px;box-shadow:0 8px 16px #00244720}.classic-nav .mega{position:static}.classic-nav-inner{min-height:62px}.classic-utility .wrap{gap:10px}}
-@media(max-width:720px){.classic-utility .wrap{font-size:11px;min-height:32px}.classic-utility .classic-divider,.classic-utility span,.classic-utility i,.classic-utility a:nth-last-child(2),.classic-utility .classic-whatsapp,.classic-ctas{display:none}.classic-nav-inner{justify-content:space-between}.classic-logo img{width:140px;height:48px}}
+@media(max-width:720px){.classic-utility .wrap{font-size:11px;min-height:32px;flex-wrap:wrap;justify-content:center;gap:4px 12px;padding:5px 0}.classic-utility .classic-divider,.classic-utility i,.classic-utility a:nth-last-child(2),.classic-utility .classic-whatsapp,.classic-ctas{display:none}.classic-utility .classic-location,.classic-utility .classic-email{display:flex}.classic-nav-inner{justify-content:space-between}.classic-logo img{width:140px;height:48px}}
 
 .classic-nav nav{align-items:center}
 .classic-nav nav a.active{border:0;padding-bottom:0;position:relative}
@@ -866,3 +866,12 @@ img{max-width:100%}
 @media(max-width:900px){.dept-detail-hero-grid{grid-template-columns:1fr 1fr;gap:22px}.dept-detail-layout{grid-template-columns:1fr}.dept-specialist{max-width:none}}
 @media(max-width:680px){.dept-detail-hero-grid{grid-template-columns:1fr}.dept-detail-image{height:230px}.condition-tags{grid-template-columns:1fr}.dept-detail-actions .btn{white-space:normal}}
 @media(prefers-reduced-motion:reduce){.classic-nav nav>a::after,.classic-nav .menu>button::after,.classic-nav .menu .mega{transition:none}}
+
+@media(max-width:720px){.classic-nav-inner{min-height:86px}.classic-logo img{width:100px;height:76px}.classic-header.is-scrolled .classic-nav-inner{min-height:62px}.classic-header.is-scrolled .classic-logo img{width:84px;height:64px}}
+
+
+.classic-utility{background:#e7e9e9;color:#3d464b}.classic-utility .classic-whatsapp{background:#d2d6d7;color:#26383f}.classic-logo img{filter:grayscale(1)}@media(max-width:720px){.classic-utility{background:#e7e9e9;color:#3d464b}}
+
+
+.classic-utility{background:#42474b;color:#fff}.classic-utility .classic-whatsapp{background:#f2a900;color:#20282c}.classic-logo img{filter:none}.classic-utility .classic-whatsapp:hover{background:#ffd04b;color:#20282c}@media(max-width:720px){.classic-utility{background:#42474b;color:#fff}}
+
