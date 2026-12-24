@@ -1,4 +1,4 @@
-# JS Global Hospital local preview
+# Rela Hospitals Redhills local preview
 
 Run npm install, then npm run dev. Open http://127.0.0.1:5173. The Express API listens on port 3001.
 
