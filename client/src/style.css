@@ -898,3 +898,5 @@ a:hover>.text-link svg,a:hover>.home-doctor-link svg,.text-link:hover svg,.dept-
 .classic-utility a,.classic-whatsapp,.classic-email{transition:color .2s ease,background-color .2s ease,transform .2s ease}
 .classic-utility a:hover{transform:translateY(-1px)}
 @media(prefers-reduced-motion:reduce){.scroll-reveal{opacity:1;transform:none;transition:none}.text-link svg,.dept-card-links svg,.home-doctor-link svg,.blog-read-link svg,.section-head .text-link svg,.classic-utility a{transition:none}}
+
+.classic-nav .department-mega{display:grid;grid-template-columns:repeat(2,minmax(170px,1fr));min-width:390px;max-width:min(460px,calc(100vw - 32px));max-height:calc(100vh - 130px);overflow-y:auto;gap:2px}.classic-nav .department-mega .mega-all{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);margin-bottom:4px;color:var(--teal)}@media(max-width:1000px){.classic-nav .department-mega{min-width:0;max-width:none;max-height:none;grid-template-columns:1fr 1fr}}@media(max-width:480px){.classic-nav .department-mega{grid-template-columns:1fr}}
